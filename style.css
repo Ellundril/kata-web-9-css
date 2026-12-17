@@ -297,6 +297,19 @@ a:hover {
   background-color: var(--rouge);
 }
 /* ─── DÉFI 6 — Les finitions du formulaire ───────────────── */
+input::placeholder {
+  color: lightgrey;
+  font-style: italic;
+}
+textarea::placeholder {
+  color: lightgrey;
+  font-style: italic;
+}
+
+.requis::after {
+  content: "*";
+  color: var(--rouge);
+}
 
 /* ─── BONUS A — Les liens externes ───────────────────────── */
 
