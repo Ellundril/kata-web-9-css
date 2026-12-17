@@ -275,7 +275,12 @@ a:hover {
 }
 
 /* ─── DÉFI 4 — La signature de la citation ───────────────── */
-
+.citation::after {
+  display: block;
+  content: "— " attr(data-auteure);
+  color: var(--gris);
+  font-size: 0.7em;
+}
 /* ─── DÉFI 5 — L'étiquette des encadrés ──────────────────── */
 
 /* ─── DÉFI 6 — Les finitions du formulaire ───────────────── */
