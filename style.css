@@ -255,6 +255,24 @@ a:hover {
 }
 
 /* ─── DÉFI 3 — Les étapes numérotées ─────────────────────── */
+.etapes {
+  counter-reset: count;
+}
+.etapes li {
+  counter-increment: count;
+}
+.etapes li::before {
+  display: list-item;
+  position: absolute;
+  left: 1em;
+  background-color: var(--rouge);
+  border-radius: 50%;
+  width: 25px;
+  height: 20px;
+  content: counter(count);
+  text-align: center;
+  padding: 0px 0px 5px 0px;
+}
 
 /* ─── DÉFI 4 — La signature de la citation ───────────────── */
 
