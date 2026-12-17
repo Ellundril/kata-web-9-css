@@ -318,3 +318,10 @@ textarea::placeholder {
   font-size: 0.7em;
 }
 /* ─── BONUS B — Le trait sous les titres ─────────────────── */
+.titre-section::after {
+  content: "";
+  width: 40px;
+  height: 8px;
+  background-color: var(--rouge);
+  display: block;
+}
