@@ -282,7 +282,20 @@ a:hover {
   font-size: 0.7em;
 }
 /* ─── DÉFI 5 — L'étiquette des encadrés ──────────────────── */
+.encadre::before {
+  content: attr(data-label);
+  background-color: var(--violet);
+  color: var(--blanc);
+  font-variant: small-caps;
+  font-size: 0.8em;
+  position: absolute;
+  top: -1em;
+  padding: 0px 5px;
+}
 
+.encadre.attention::before {
+  background-color: var(--rouge);
+}
 /* ─── DÉFI 6 — Les finitions du formulaire ───────────────── */
 
 /* ─── BONUS A — Les liens externes ───────────────────────── */
