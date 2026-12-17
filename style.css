@@ -237,7 +237,7 @@ a:hover {
 
 /* ─── DÉFI 1 — L'ouverture de l'édito ────────────────────── */
 .chapo::first-letter {
-  color: red;
+  color: var(--rouge);
   font-size: 4em;
   float: left;
   line-height: 0.01;
